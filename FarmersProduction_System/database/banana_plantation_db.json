@@ -1,0 +1,438 @@
+{
+  "Plots": [
+    {
+      "PlotId": 1,
+      "PlotName": "Block A - North Slope",
+      "Location": "Sector 1 - Barangay Maligaya",
+      "AreaHectares": 3.5,
+      "SoilType": "Alluvial Loam",
+      "Notes": "Export Cavendish block with overhead cableway to Packing House 1",
+      "CreatedAt": "2026-01-15T00:00:00"
+    },
+    {
+      "PlotId": 2,
+      "PlotName": "Block B - River Flat",
+      "Location": "Sector 2 - Barangay San Isidro",
+      "AreaHectares": 2.2,
+      "SoilType": "Silty Clay Loam",
+      "Notes": "Drip-irrigated Lakatan block",
+      "CreatedAt": "2026-02-10T00:00:00"
+    },
+    {
+      "PlotId": 3,
+      "PlotName": "Block C - East Terrace",
+      "Location": "Sector 3 - Barangay Mabuhay",
+      "AreaHectares": 2.8,
+      "SoilType": "Volcanic Sandy Loam",
+      "Notes": "High-density Saba / Cardava block",
+      "CreatedAt": "2026-03-05T00:00:00"
+    }
+  ],
+  "Crops": [
+    {
+      "CropId": 1,
+      "PlotId": 1,
+      "PlotName": "Block A - North Slope",
+      "CropName": "Banana",
+      "Variety": "Cavendish (Grand Nain)",
+      "PlantedDate": "2026-02-01T00:00:00",
+      "ExpectedHarvestDate": "2026-11-15T00:00:00",
+      "Status": "Harvested",
+      "Notes": "1,850 mats/ha; blue bunch bags applied at shooting"
+    },
+    {
+      "CropId": 2,
+      "PlotId": 2,
+      "PlotName": "Block B - River Flat",
+      "CropName": "Banana",
+      "Variety": "Lakatan",
+      "PlantedDate": "2026-03-15T00:00:00",
+      "ExpectedHarvestDate": "2026-12-20T00:00:00",
+      "Status": "Growing",
+      "Notes": "First ratoon cycle; deleafing every 2 weeks"
+    },
+    {
+      "CropId": 3,
+      "PlotId": 3,
+      "PlotName": "Block C - East Terrace",
+      "CropName": "Banana",
+      "Variety": "Saba / Cardava",
+      "PlantedDate": "2026-04-10T00:00:00",
+      "ExpectedHarvestDate": "2027-01-25T00:00:00",
+      "Status": "Growing",
+      "Notes": "Cooking banana block; hardy against wind"
+    }
+  ],
+  "HarvestLogs": [
+    {
+      "HarvestId": 1,
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain))",
+      "PlotName": "Block A - North Slope",
+      "HarvestDate": "2026-11-12T00:00:00",
+      "QuantityKg": 4200,
+      "QualityGrade": "Class A (Export)",
+      "Notes": "168 bunches delivered via cableway to Packing House 1 - Main"
+    },
+    {
+      "HarvestId": 2,
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain))",
+      "PlotName": "Block A - North Slope",
+      "HarvestDate": "2026-11-24T00:00:00",
+      "QuantityKg": 3150,
+      "QualityGrade": "Class A (Export)",
+      "Notes": "126 bunches harvested; washed in de-latexing tank"
+    },
+    {
+      "HarvestId": 3,
+      "CropId": 2,
+      "CropName": "Banana (Lakatan)",
+      "PlotName": "Block B - River Flat",
+      "HarvestDate": "2026-12-02T00:00:00",
+      "QuantityKg": 1480,
+      "QualityGrade": "Class B (Domestic)",
+      "Notes": "Early selective harvest sent to Packing House 2 - North"
+    }
+  ],
+  "Expenses": [
+    {
+      "ExpenseId": 1,
+      "PlotId": 1,
+      "PlotName": "Block A - North Slope",
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain)) - Block A - North Slope",
+      "ExpenseDate": "2026-02-01T00:00:00",
+      "Category": "Suckers / Tissue Culture",
+      "Description": "Cavendish tissue-cultured plantlets (2,500 pcs)",
+      "Amount": 37500
+    },
+    {
+      "ExpenseId": 2,
+      "PlotId": 1,
+      "PlotName": "Block A - North Slope",
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain)) - Block A - North Slope",
+      "ExpenseDate": "2026-07-14T00:00:00",
+      "Category": "Fertilizer",
+      "Description": "Urea 46-0-0 & Muriate of Potash (0-0-60) basal + side-dress",
+      "Amount": 24800
+    },
+    {
+      "ExpenseId": 3,
+      "PlotId": 2,
+      "PlotName": "Block B - River Flat",
+      "CropId": 2,
+      "CropName": "Banana (Lakatan) - Block B - River Flat",
+      "ExpenseDate": "2026-09-18T00:00:00",
+      "Category": "Fungicide / Sigatoka Control",
+      "Description": "Black Sigatoka foliar spray & sticker",
+      "Amount": 9400
+    },
+    {
+      "ExpenseId": 4,
+      "PlotId": 1,
+      "PlotName": "Block A - North Slope",
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain)) - Block A - North Slope",
+      "ExpenseDate": "2026-11-12T00:00:00",
+      "Category": "Packing House Labor",
+      "Description": "De-handing, washing, alum treatment & boxing crew",
+      "Amount": 14200
+    },
+    {
+      "ExpenseId": 5,
+      "PlotId": null,
+      "PlotName": "",
+      "CropId": null,
+      "CropName": "",
+      "ExpenseDate": "2026-11-15T00:00:00",
+      "Category": "Packaging Materials (BoM)",
+      "Description": "Corrugated boxes, EPE foam sheets & PE liner bags restock",
+      "Amount": 28500
+    }
+  ],
+  "StockMovements": [
+    {
+      "MovementId": 1,
+      "MovementDate": "2026-11-12T00:00:00",
+      "MovementType": "Stock In",
+      "PackingFacility": "Packing House 1 - Main",
+      "ItemCategory": "Packed Bananas",
+      "ItemName": "Cavendish Export Box (13.5 kg)",
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain)) - Block A - North Slope",
+      "HarvestId": 1,
+      "PartyName": "Block A Harvest & Packing Line 1",
+      "Quantity": 280,
+      "Unit": "boxes",
+      "UnitPrice": 680,
+      "TotalValue": 190400,
+      "Notes": "Packed from Harvest #1 (13.5 kg net/box)"
+    },
+    {
+      "MovementId": 2,
+      "MovementDate": "2026-11-14T00:00:00",
+      "MovementType": "Stock Out",
+      "PackingFacility": "Packing House 1 - Main",
+      "ItemCategory": "Packed Bananas",
+      "ItemName": "Cavendish Export Box (13.5 kg)",
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain)) - Block A - North Slope",
+      "HarvestId": 1,
+      "PartyName": "Mindanao Export Reefer Van #04",
+      "Quantity": 200,
+      "Unit": "boxes",
+      "UnitPrice": 680,
+      "TotalValue": 136000,
+      "Notes": "Dispatched to Davao container terminal"
+    },
+    {
+      "MovementId": 3,
+      "MovementDate": "2026-11-25T00:00:00",
+      "MovementType": "Stock Out",
+      "PackingFacility": "Cold Storage & Ripening Area",
+      "ItemCategory": "Packed Bananas",
+      "ItemName": "Cavendish Class A (13.5 kg Box)",
+      "CropId": 1,
+      "CropName": "Banana (Cavendish (Grand Nain)) - Block A - North Slope",
+      "HarvestId": 2,
+      "PartyName": "Metro Supermarket Cold Chain",
+      "Quantity": 150,
+      "Unit": "boxes",
+      "UnitPrice": 700,
+      "TotalValue": 105000,
+      "Notes": "Ethylene-ripened batch dispatched"
+    },
+    {
+      "MovementId": 4,
+      "MovementDate": "2026-12-02T00:00:00",
+      "MovementType": "Stock In",
+      "PackingFacility": "Packing House 2 - North",
+      "ItemCategory": "Fresh Harvested Bananas",
+      "ItemName": "Lakatan Banana (Fresh Harvested)",
+      "CropId": 2,
+      "CropName": "Banana (Lakatan) - Block B - River Flat",
+      "HarvestId": 3,
+      "PartyName": "Block B Harvest Crew",
+      "Quantity": 1480,
+      "Unit": "kg",
+      "UnitPrice": 52,
+      "TotalValue": 76960,
+      "Notes": "Received at sorting & grading table"
+    },
+    {
+      "MovementId": 5,
+      "MovementDate": "2026-12-03T00:00:00",
+      "MovementType": "Stock Out",
+      "PackingFacility": "Packing House 2 - North",
+      "ItemCategory": "Packed Bananas",
+      "ItemName": "Lakatan Domestic Box (15 kg)",
+      "CropId": 2,
+      "CropName": "Banana (Lakatan) - Block B - River Flat",
+      "HarvestId": 3,
+      "PartyName": "Public Market Wholesaler #12",
+      "Quantity": 42,
+      "Unit": "boxes",
+      "UnitPrice": 780,
+      "TotalValue": 32760,
+      "Notes": "Delivered via closed truck"
+    }
+  ],
+  "InventoryItems": [
+    {
+      "ItemId": 1,
+      "ItemName": "Cavendish Export Box (13.5 kg)",
+      "Category": "Banana Stock (Packed / Fresh)",
+      "PackingFacility": "Cold Storage & Ripening Area",
+      "Quantity": 120,
+      "Unit": "boxes",
+      "UnitPrice": 680,
+      "ReorderLevel": 50,
+      "LastUpdated": "2026-12-05T09:30:00",
+      "Notes": "Ready for reefer dispatch (est. sales value)"
+    },
+    {
+      "ItemId": 2,
+      "ItemName": "Banana (Cavendish Fresh)",
+      "Category": "Banana Stock (Packed / Fresh)",
+      "PackingFacility": "Packing House 1 - Main",
+      "Quantity": 1620,
+      "Unit": "kg",
+      "UnitPrice": 42,
+      "ReorderLevel": 500,
+      "LastUpdated": "2026-12-05T10:00:00",
+      "Notes": "Washed hands awaiting export boxing"
+    },
+    {
+      "ItemId": 3,
+      "ItemName": "Banana (Lakatan Fresh)",
+      "Category": "Banana Stock (Packed / Fresh)",
+      "PackingFacility": "Packing House 2 - North",
+      "Quantity": 850,
+      "Unit": "kg",
+      "UnitPrice": 52,
+      "ReorderLevel": 300,
+      "LastUpdated": "2026-12-05T10:15:00",
+      "Notes": "Class A/B Lakatan ready for domestic crates"
+    },
+    {
+      "ItemId": 4,
+      "ItemName": "Packaging Boxes (Corrugated 13.5kg)",
+      "Category": "BoM - Packaging Boxes",
+      "PackingFacility": "Packaging Materials Bodega",
+      "Quantity": 450,
+      "Unit": "pcs",
+      "UnitPrice": 48,
+      "ReorderLevel": 150,
+      "LastUpdated": "2026-12-05T08:00:00",
+      "Notes": "5-ply ventilated banana export cartons"
+    },
+    {
+      "ItemId": 5,
+      "ItemName": "EPE Foam Sheets",
+      "Category": "BoM - EPE Foam",
+      "PackingFacility": "Packaging Materials Bodega",
+      "Quantity": 900,
+      "Unit": "pcs",
+      "UnitPrice": 6.5,
+      "ReorderLevel": 300,
+      "LastUpdated": "2026-12-05T08:05:00",
+      "Notes": "2mm EPE cushioning pads between banana hands"
+    },
+    {
+      "ItemId": 6,
+      "ItemName": "Polyethylene (PE) Liner Bag",
+      "Category": "BoM - PE Liner Bag",
+      "PackingFacility": "Packaging Materials Bodega",
+      "Quantity": 120,
+      "Unit": "pcs",
+      "UnitPrice": 4.5,
+      "ReorderLevel": 150,
+      "LastUpdated": "2026-12-05T08:10:00",
+      "Notes": "Low stock - vacuum/perforated PE inner bag"
+    },
+    {
+      "ItemId": 7,
+      "ItemName": "Urea 46-0-0 Fertilizer",
+      "Category": "Fertilizer",
+      "PackingFacility": "Field Sorting Shed",
+      "Quantity": 18,
+      "Unit": "bags",
+      "UnitPrice": 1450,
+      "ReorderLevel": 8,
+      "LastUpdated": "2026-12-04T14:00:00",
+      "Notes": "50kg bags for vegetative follower suckers"
+    },
+    {
+      "ItemId": 8,
+      "ItemName": "Sigatoka Control Fungicide",
+      "Category": "Fungicide & Pesticide",
+      "PackingFacility": "Field Sorting Shed",
+      "Quantity": 4,
+      "Unit": "liters",
+      "UnitPrice": 980,
+      "ReorderLevel": 5,
+      "LastUpdated": "2026-12-04T14:10:00",
+      "Notes": "Below reorder level - schedule replenishment"
+    }
+  ],
+  "BomItems": [
+    {
+      "BomId": 1,
+      "PackProductName": "Cavendish Export Box (13.5 kg)",
+      "ComponentName": "Packaging Boxes",
+      "InventoryItemId": 4,
+      "InventoryItemName": "Packaging Boxes (Corrugated 13.5kg)",
+      "PackingFacility": "Packing House 1 - Main",
+      "QtyPerBox": 1,
+      "Unit": "pcs",
+      "UnitCost": 48,
+      "Notes": "1 ventilated top/bottom corrugated carton per packed box"
+    },
+    {
+      "BomId": 2,
+      "PackProductName": "Cavendish Export Box (13.5 kg)",
+      "ComponentName": "EPE Foam",
+      "InventoryItemId": 5,
+      "InventoryItemName": "EPE Foam Sheets",
+      "PackingFacility": "Packing House 1 - Main",
+      "QtyPerBox": 2,
+      "Unit": "pcs",
+      "UnitCost": 6.5,
+      "Notes": "2 protective EPE foam pads (cluster separator + top cushion)"
+    },
+    {
+      "BomId": 3,
+      "PackProductName": "Cavendish Export Box (13.5 kg)",
+      "ComponentName": "Polyethylene (PE) Liner Bag",
+      "InventoryItemId": 6,
+      "InventoryItemName": "Polyethylene (PE) Liner Bag",
+      "PackingFacility": "Packing House 1 - Main",
+      "QtyPerBox": 1,
+      "Unit": "pcs",
+      "UnitCost": 4.5,
+      "Notes": "1 moisture-retaining PE liner bag per box"
+    },
+    {
+      "BomId": 4,
+      "PackProductName": "Cavendish Export Box (13.5 kg)",
+      "ComponentName": "Banana (Fresh Harvest)",
+      "InventoryItemId": 2,
+      "InventoryItemName": "Banana (Cavendish Fresh)",
+      "PackingFacility": "Packing House 1 - Main",
+      "QtyPerBox": 13.5,
+      "Unit": "kg",
+      "UnitCost": 35,
+      "Notes": "13.50 kg net de-handed Cavendish bananas per export box"
+    },
+    {
+      "BomId": 5,
+      "PackProductName": "Lakatan Domestic Box (15 kg)",
+      "ComponentName": "Packaging Boxes",
+      "InventoryItemId": 4,
+      "InventoryItemName": "Packaging Boxes (Corrugated 13.5kg)",
+      "PackingFacility": "Packing House 2 - North",
+      "QtyPerBox": 1,
+      "Unit": "pcs",
+      "UnitCost": 48,
+      "Notes": "1 carton per domestic Lakatan box"
+    },
+    {
+      "BomId": 6,
+      "PackProductName": "Lakatan Domestic Box (15 kg)",
+      "ComponentName": "EPE Foam",
+      "InventoryItemId": 5,
+      "InventoryItemName": "EPE Foam Sheets",
+      "PackingFacility": "Packing House 2 - North",
+      "QtyPerBox": 1,
+      "Unit": "pcs",
+      "UnitCost": 6.5,
+      "Notes": "1 EPE foam layer"
+    },
+    {
+      "BomId": 7,
+      "PackProductName": "Lakatan Domestic Box (15 kg)",
+      "ComponentName": "Polyethylene (PE) Liner Bag",
+      "InventoryItemId": 6,
+      "InventoryItemName": "Polyethylene (PE) Liner Bag",
+      "PackingFacility": "Packing House 2 - North",
+      "QtyPerBox": 1,
+      "Unit": "pcs",
+      "UnitCost": 4.5,
+      "Notes": "1 PE liner bag"
+    },
+    {
+      "BomId": 8,
+      "PackProductName": "Lakatan Domestic Box (15 kg)",
+      "ComponentName": "Banana (Fresh Harvest)",
+      "InventoryItemId": 3,
+      "InventoryItemName": "Banana (Lakatan Fresh)",
+      "PackingFacility": "Packing House 2 - North",
+      "QtyPerBox": 15,
+      "Unit": "kg",
+      "UnitCost": 40,
+      "Notes": "15.00 kg fresh Lakatan hands per box"
+    }
+  ]
+}
