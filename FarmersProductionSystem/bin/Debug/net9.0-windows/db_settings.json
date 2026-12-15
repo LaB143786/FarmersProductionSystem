@@ -1,0 +1,10 @@
+{
+  "StorageMode": "MySQL",
+  "LocalDatabasePath": "D:\\eddie\\FarmersProductionSystem\\FarmersProduction_System\\database\\banana_plantation_db.json",
+  "Host": "localhost",
+  "Port": 3306,
+  "Database": "banana_plantation_db",
+  "Username": "root",
+  "Password": "",
+  "IsLocalMode": false
+}
